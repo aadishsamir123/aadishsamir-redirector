@@ -1,0 +1,3 @@
+# Permanent redirect from aadishsamir.pages.dev to aadish.dev
+# This will redirect all paths while preserving the URL structure
+/* https://aadish.dev/:splat 301
